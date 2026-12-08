@@ -1,178 +1,178 @@
 [[SIFDecode]]
 arch = "aarch64"
-git-tree-sha1 = "e92a50b05e5b36d5480abae7879b7dd47735479c"
+git-tree-sha1 = "ed66c8e36a60c74fe1f3fd1977a07bb1ab6ec9f6"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[SIFDecode.download]]
-    sha256 = "edbd4c575c9db0be1a6226cb67803611102a8d2096f886707ffaaf19994dc636"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.aarch64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "415ec7042447861feb6ad73ffe279fb10365f866f60c41f233ed5f1b740b56e4"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.aarch64-apple-darwin-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "aarch64"
-git-tree-sha1 = "360fbf7d79950bcf65fd53ee82897e8a1f7b5304"
+git-tree-sha1 = "62bfbfe41a4629c76c101b6cec9a35a61cd856b4"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "df0491def528e0a6c55e4e752bb547cb718c401c9dea00b0e28dd49bb61a2017"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.aarch64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "64156db988fe5d7364303719a525c90ad00b6364fb41d6e1386974aa89d76077"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.aarch64-linux-gnu-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "aarch64"
-git-tree-sha1 = "b115c34039708b31b878910838cc61b2442185d8"
+git-tree-sha1 = "97b488a020343c9092d050c2ee9d3c63eb11c76b"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "222aeb4d1ac435db4de84b0717bae50d508abe99d51b4f4e78a726342821bf30"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.aarch64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "2ec54964af2d73df8d5f25d4855e25497c4600d0a536e75acd00431790f17836"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.aarch64-linux-musl-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "aarch64"
-git-tree-sha1 = "d261edbc80508c7790c68a09605a305217347344"
+git-tree-sha1 = "dab9cb4dec02b1405957485e08b3b2a4be32c955"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 
     [[SIFDecode.download]]
-    sha256 = "a9aff0058e1624c2d0b1bbb8a5f543dccca3fd85619ad74363b0b24ce34493da"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.aarch64-unknown-freebsd-libgfortran5.tar.gz"
+    sha256 = "47c1b1357588b43d7e54d290284bd3eb5a87ee355d169fcfcada28585fec9f65"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.aarch64-unknown-freebsd-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "9b4505f090bf51090c904c89e8f2bc5799cb1182"
+git-tree-sha1 = "733e6ed8b185e5cfd33fa03883d641d6edd06789"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "04878aff2447e0c1053c322de8d8ec6a482da14bc7ffffab5afb01e72c292ced"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "a842681d24e5c60fac4364a35d3f6294d2328ca797005f1572ce7c6d8bb4c29e"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "910c698496dc50660190f083d613dedd214e99f9"
+git-tree-sha1 = "2d10304c951541e662f7bb9c208393d7525a9e3f"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "4d12633de89f1b99d4ca7b3aabd0ff3a94267caaf86a0f395e5630170bcd0f95"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.armv6l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "23ab6a03ece2394f961622fe35872187327c754f41934cd386d4af7b78dccddc"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.armv6l-linux-musleabihf-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "b8a848203dcee00f542f363b9c24559504883b77"
+git-tree-sha1 = "ec94e6ba6d554027bb30f000291f57d81d1d8653"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "064dfe5aa258a5464ba6f27aabd819ca034b84f006f5f34233797a29e941bb02"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "29b597fa003937ffc99841572ac039af67a0756ce9d4662fe033a839734c9346"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "59e14f7ef84d81606098fa3a51ef7821c22bf455"
+git-tree-sha1 = "6d5ba0ecbe44625d71b65d4dad7c3df4f57d2386"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "64a45046b5f45fca164060d74dd78a7dfc179ecc5d05296e3b3f69674f20c829"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.armv7l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "60289b8aa08d144d1a32e0d1bb6fed134e469a269a94c71cb53dd6baaf5b780d"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.armv7l-linux-musleabihf-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "i686"
-git-tree-sha1 = "a9989c4bc378838cc0ef57d60cbdb146e3b98b16"
+git-tree-sha1 = "b7f252c5a1046303886a0e0d4b6016660ee879ff"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "6a44f0bdcb3af8eb0762bc65b7cf66e67795ba896754b79f06be553849f2657c"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.i686-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "1d743cee84be4d6189f5a3e4efa87a0deff7764ed93b5525cbdd53da76e22b1b"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.i686-linux-gnu-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "i686"
-git-tree-sha1 = "abbc505559dcb0a7fbe0a4b2ae3b62501a20c122"
+git-tree-sha1 = "6904e2a78e4911c4d3b903a2c46a76e4097df341"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "309a7ab8b15bd1461635c8530d6e0cc843b63b0d085846f7771ebdba92e2f51b"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.i686-linux-musl-libgfortran5.tar.gz"
+    sha256 = "e852e70b413856a3ddfcb706b347ee1e538062cd80dd207f6f12321e5efada4e"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.i686-linux-musl-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "i686"
-git-tree-sha1 = "54e52269ce4061fc2619ae148ffa821763813008"
+git-tree-sha1 = "29e8714a63f5793df514b552fa40b46adc237ad9"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[SIFDecode.download]]
-    sha256 = "fefb10cdcdb36603d8cdfb4e4393778054931ea276fda597a6ff5915898ba21c"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.i686-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "86e437ace68addb32249bf2c0c5640cde76b23371c9d06b13f862eea932e39ae"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.i686-w64-mingw32-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "powerpc64le"
-git-tree-sha1 = "915e66705b4628dbfcde020c1051f4e4fbb2e20a"
+git-tree-sha1 = "814dc386a42e65a7c4c3a02ab8cccd76ac5b7bb8"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "bc877ff2bccc315be01be5a1aeae3af804d67d5309c4b1a52720e1a63e3e9b3f"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.powerpc64le-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "5bc35634fafeb14ad230c883ab98aa96028b2eaeca0da422d90e2e0a5a658854"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.powerpc64le-linux-gnu-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "riscv64"
-git-tree-sha1 = "b12174f9a8634eeeba9e28178304e17978fd2dba"
+git-tree-sha1 = "658823e4fc7c8633ba46cc745bd3d5fde19f2bf5"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "95e553f636dc768cb239d9e44db46625ddf70057a4cfebecfcf5600abbdbff14"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.riscv64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "54b48f191ec1a89e0098860fd0c98da0809887a01cbf1ab6bd63986e678310b5"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.riscv64-linux-gnu-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "x86_64"
-git-tree-sha1 = "87a66e52dd033068ba333133ea3725221e478ce2"
+git-tree-sha1 = "c1c4069fb281664c79735355ef81793075feb1c4"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[SIFDecode.download]]
-    sha256 = "56ea555b2c1232b619f19ca82e8359309caa88a2c5b15dfc0984bc27d9b90698"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.x86_64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "609d4ee29f6144bcbaf7a29ec83f33aaf01f6b9e18f350c5a362d5151434d90d"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.x86_64-apple-darwin-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "x86_64"
-git-tree-sha1 = "a95d58f3579c0affef5a2d0e3e27219b3f7fdee9"
+git-tree-sha1 = "be9f274a4e5e1d00afbfa3e7192f7891681493c0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "ca6931054d20cad39d4c9e6c4d1b397173b04136b06fca2836baaa58fc4b3c0c"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.x86_64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "fe82358c3c0729c3eb55ca4e19cf7b441f9d0fdf0a2d3ee639de30334b88ccc1"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.x86_64-linux-gnu-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "x86_64"
-git-tree-sha1 = "efeb30200fb788203b75b8d071bc213d0f01f4c0"
+git-tree-sha1 = "28a468376b329a1760a268112ceb882d6e62f54b"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[SIFDecode.download]]
-    sha256 = "3fda3a682f0858df90f4dc02eb85573c0d82ea0c578df44d0333b062aa6b74bf"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.x86_64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "1201b664c1cc5dc938510d815907c8654c614504df0ade270e696222b34598a2"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.x86_64-linux-musl-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "x86_64"
-git-tree-sha1 = "9e2d73274d4e4abb3f04a150f8d2ad500cd21ceb"
+git-tree-sha1 = "cd41777f626afed93149198239892656f1856489"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 
     [[SIFDecode.download]]
-    sha256 = "fc46f0651edb60181102856185186dd271e812c336fc56070ef3b4582a242cfa"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.x86_64-unknown-freebsd-libgfortran5.tar.gz"
+    sha256 = "dc3b1185c27a4ffc72bb9b5203291d6811af8023005e6bf4bdd2b4f3a99c7125"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.x86_64-unknown-freebsd-libgfortran5.tar.gz"
 [[SIFDecode]]
 arch = "x86_64"
-git-tree-sha1 = "526ebeb60a3a154f65bcea294fd4e65f819969d9"
+git-tree-sha1 = "26f9a54f7d8836ce9282f89040eb67146deb01e2"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[SIFDecode.download]]
-    sha256 = "878bf1adf4a3be4ab24a8c5af560f96b77c16829e1e213e186c8bc3ef7a0e937"
-    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.1+0/SIFDecode.v3.1.1.x86_64-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "1342f06bc79433a86e67451c0d47221863649aab9f2f71847346f478aa0e1dbe"
+    url = "https://github.com/JuliaBinaryWrappers/SIFDecode_jll.jl/releases/download/SIFDecode-v3.1.2+0/SIFDecode.v3.1.2.x86_64-w64-mingw32-libgfortran5.tar.gz"

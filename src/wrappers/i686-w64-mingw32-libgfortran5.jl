@@ -3,19 +3,19 @@ export clsf, sifdecoder, slct
 
 using CompilerSupportLibraries_jll
 JLLWrappers.@generate_wrapper_header("SIFDecode")
-JLLWrappers.@declare_executable_product(clsf)
 JLLWrappers.@declare_executable_product(sifdecoder)
+JLLWrappers.@declare_executable_product(clsf)
 JLLWrappers.@declare_executable_product(slct)
 function __init__()
     JLLWrappers.@generate_init_header(CompilerSupportLibraries_jll)
     JLLWrappers.@init_executable_product(
-        clsf,
-        "bin\\clsf.exe",
+        sifdecoder,
+        "bin\\sifdecoder.exe",
     )
 
     JLLWrappers.@init_executable_product(
-        sifdecoder,
-        "bin\\sifdecoder.exe",
+        clsf,
+        "bin\\clsf.exe",
     )
 
     JLLWrappers.@init_executable_product(
